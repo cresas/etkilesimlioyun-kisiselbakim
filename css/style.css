@@ -1,10 +1,11 @@
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background: #f0f0f0;
   text-align: center;
+  user-select: none; /* Sayfa üzerindeki tüm yazıların seçilmesini engeller */
 }
+
 #header {
   background: #6bbf4e;
   color: white;
@@ -13,9 +14,11 @@ body {
   padding: 10px 20px;
   font-weight: bold;
 }
+
 #quiz-container {
   margin-top: 250px;
 }
+
 #question-box {
   background: white;
   margin: auto;
@@ -24,48 +27,58 @@ body {
   border: 3px solid #b5d7a8;
   border-radius: 10px;
 }
+
 .option {
   display: inline-block;
   width: 40%;
   margin: 10px;
   cursor: pointer;
 }
+
 .option img {
   width: 100%;
   height: auto;
   border: 3px solid transparent;
   border-radius: 10px;
+  object-fit: cover; /* Resmin oranlarını koruyarak doldurmasını sağlar */
 }
+
 .option.correct img {
   border-color: green;
 }
+
 .option.wrong img {
   border-color: red;
 }
+
 #result-screen {
   display: none;
   background: linear-gradient(to bottom, #9cd67d, #3b4b2e);
   color: white;
   padding: 50px 20px;
+  position: relative;
 }
+
 #result-screen h1 {
   font-size: 64px;
   margin-bottom: 20px;
 }
+
 #results {
   font-size: 18px;
 }
+
 .hidden {
   display: none;
 }
 
 .result-item {
-  background-color: white; /* Beyaz arka plan rengi */
-  color : black ; 
+  background-color: white;
+  color: black;
   padding: 1rem;
   margin-bottom: 1rem;
   border-radius: 8px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Hafif gölge efekti */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .result-img {
@@ -77,97 +90,20 @@ body {
   margin: 0.5rem 0;
 }
 
-
 .selected-img {
   border: 3px solid transparent;
   border-radius: 10px;
-}
-
-.correct-img {
-  border: 3px solid green; /* Doğru cevabın yeşil çerçeveli görseli */
-  border-radius: 10px;
-}
-
-.wrong-img {
-  border: 3px solid red; /* Yanlış cevabın kırmızı çerçeveli görseli */
-  border-radius: 10px;
-}
-
-
-#result-screen h2 {
-  color: green;
-  font-size: 2rem;
-  font-weight: bold;
-  text-align: center;
-  margin-top: 20px;
-}
-
-#result-screen p {
-  text-align: center;
-  font-size: 1.2rem;
-}
-
-/* Tebrikler yazısını şık ve belirgin hale getirmek için */
-#result-screen h2 {
-  color: green;
-  font-size: 2rem;
-  font-weight: bold;
-  text-align: center;
-  margin-top: 20px;
-}
-
-#result-screen p {
-  text-align: center;
-  font-size: 1.2rem;
-}
-
-/* Sonuçların görseli ve detayları arasındaki boşlukları artırma */
-.question-summary {
-  margin-bottom: 30px;
-  padding: 10px;
-  background-color: #f7f7f7;
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-
-.image-summary {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  align-items: center;
 }
 
 .correct-img {
   border: 3px solid green;
   border-radius: 10px;
-  box-shadow: 0 2px 4px rgba(0, 255, 0, 0.2);
 }
 
 .wrong-img {
   border: 3px solid red;
   border-radius: 10px;
-  box-shadow: 0 2px 4px rgba(255, 0, 0, 0.2);
 }
-
-.selected-img {
-  border: 3px solid transparent;
-  border-radius: 10px;
-}
-
-/* Tebrikler yazısını şık ve belirgin hale getirmek için */
-#result-screen h2 {
-  color: green;
-  font-size: 2rem;
-  font-weight: bold;
-  text-align: center;
-  margin-top: 20px;
-}
-
-#result-screen p {
-  text-align: center;
-  font-size: 1.2rem;
-}
-
 
 #result-screen h2 {
   color: green;
@@ -182,19 +118,6 @@ body {
   font-size: 1.2rem;
 }
 
-#result-screen h3 {
-  color: green;
-  font-size: 2rem;
-  font-weight: bold;
-  text-align: center;
-  margin-top: 20px;
-}
-
-body {
-  user-select: none; /* Sayfa üzerindeki tüm yazıların seçilmesini engeller */
-}
-
-/* Başlangıca dönme butonu */
 #restart-button {
   padding: 10px 20px;
   background-color: #4CAF50;
@@ -211,38 +134,29 @@ body {
   transition: background-color 0.3s ease;
 }
 
-/* Hover efekti */
 #restart-button:hover {
   background-color: #45a049;
-}
-
-/* Oyun Sonu ekranında butonun konumu sağ alt köşe */
-#result-screen {
-  display: none;
-  background: linear-gradient(to bottom, #9cd67d, #3b4b2e);
-  color: white;
-  padding: 50px 20px;
-  position: relative; /* Relative pozisyon verildi */
 }
 
 #restart-button {
   position: absolute;
   bottom: 20px;
-  right: 20px; /* Sağ altta yer alması için */
-  font-weight: bold;
-}
-
-.option img {
-  width: 500px;
-  height: 350px;
-  object-fit: cover; /* Resmin oranlarını koruyarak doldurmasını sağlar */
-  border: 3px solid transparent;
-  border-radius: 10px;
+  right: 20px;
 }
 
 @media (max-width: 600px) {
-  /* For smaller screens like mobile devices */
+  /* Adjustments for smaller screens */
+  #question-box {
+    width: 90%; /* Make question box more narrow on mobile */
+  }
+
+  .option {
+    width: 80%; /* Reduce the width of the options */
+  }
+
   .option img {
-    max-width: 150px; /* Adjust for mobile */
+    width: 100%;
+    max-width: 150px; /* Limit the image size on smaller screens */
+    height: auto;
   }
 }
