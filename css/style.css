@@ -239,3 +239,10 @@ body {
   border: 3px solid transparent;
   border-radius: 10px;
 }
+
+@media (max-width: 600px) {
+  /* For smaller screens like mobile devices */
+  .option img {
+    max-width: 150px; /* Adjust for mobile */
+  }
+}
