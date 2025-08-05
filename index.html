@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etkileşimli Oyun - Kişisel Bakım</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="header">
+    <span id="score-display">Skor: 0</span>
+    <span id="question-counter">Soru 1 / 3</span>
+    <span id="timer">00:00</span>
+  </div>
+  <div id="quiz-container">
+    <div id="question-box">
+      <p id="question-text">Soru yükleniyor...</p>
+      <div id="options">
+        <div class="option" id="optionA">
+          <img src="" alt="Option A">
+        </div>
+        <div class="option" id="optionB">
+          <img src="" alt="Option B">
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="result-screen" class="hidden">
+    <h1>OYUN SONU</h1>
+    <div id="results">
+      <p><strong>SKOR</strong> <span id="final-score">0</span></p>
+      <p><strong>SÜRE</strong> <span id="final-time">00:00</span></p>
+      <p><strong>DOĞRU</strong> <span id="correct-count">0</span> / <span id="total-questions">0</span></p>
+      <div id="final-details"></div> <!-- Burada sonuçları görsel olarak listeleyeceğiz -->
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
